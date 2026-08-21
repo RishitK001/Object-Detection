@@ -1,0 +1,10 @@
+{
+  "name": "VisionAI - Real-Time Object Detection",
+  "description": "100% browser-based real-time object detection powered locally by TensorFlow.js and COCO-SSD.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
